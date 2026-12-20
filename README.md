@@ -8,7 +8,7 @@ AI로 만든 모바일 앱 UI/UX 디자인 시안입니다. (코디세이 [세�
 
 [하루한손_프로토타입 열기 (보기 권한)](https://www.figma.com/design/VpCbDKZsnDN5AXiK47zSHS/%ED%95%98%EB%A3%A8%ED%95%9C%EC%86%90_%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85?node-id=0-1&t=5aiAWxzkstDngvI2-1)
 
-![화면 흐름과 Hotspot](figma/화면흐름_Hotspot.png)
+![화면 흐름과 Hotspot]-png이미지로 확인 가능
 
 | 화면 | 클릭 영역(Hotspot) | 이동할 화면 |
 | :--- | :--- | :--- |
